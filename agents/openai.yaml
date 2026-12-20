@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏社媒运营"
+  short_description: "从同类短片调研、实机选片和剪辑，到多平台分发、排期与复盘"
+  default_prompt: "用 $game-social-studio 带我给游戏做宣传。先问我最需要补充的信息，能直接做的就替我做，先给我看本地样片。"
